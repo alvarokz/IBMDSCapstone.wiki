@@ -9,4 +9,4 @@ Brazil is a country with so many problems, specialy these days. When the economy
 
 ### Data
 
-The main data that I will use is the list of postal codes/neighbourhood (available on [URL](https://cep.guiamais.com.br/busca/savassi-belo+horizonte-mg)) of one of the brazilian big cities , Belo Horizonte, specialy one of the most festive neighbourhoods, Savassi. Then I will take the latitude and longitude data for every avenue in this neighbourhood, and cross this data with Foursquare, to retrieve the information of all the restaurant, and choose the the category that least appears
+The main data that I will use is the list of postal codes/neighbourhood (available on [URL](https://cep.guiamais.com.br/busca/savassi-belo+horizonte-mg)) of one of the brazilian big cities , Belo Horizonte, specialy one of the most festive neighbourhoods, Savassi. Then I will take the latitude and longitude data for every avenue in this neighbourhood, and cross this data with Foursquare, to retrieve the category and aditional information of all the restaurant in the area, and choose the the category that least appears.
